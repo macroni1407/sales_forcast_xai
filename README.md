@@ -34,7 +34,7 @@
   Interpretable model predictions with local and global SHAP value analysis.
 
 * **Interactive Streamlit App:**
-  A web interface (`app.py`) that enables users to explore store-level forecasts and historical trends.
+  A web interface (`main.py`) that enables users to explore store-level forecasts and historical trends.
 
 ## Deliverables
 
@@ -46,7 +46,7 @@
 ## Project Structure
 
 ```bash
-├── app.py                          # Streamlit web app for user interaction
+├── main.py                          # Streamlit web app for user interaction
 ├── check_data/
 │   ├── check_data.xlsx             # Excel file for checking prediction
 │   └── prediction_results.csv      # Model prediction output
