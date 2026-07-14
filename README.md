@@ -11,6 +11,11 @@
 
 - At its core, this project builds a sales forecasting model using **LightGBM**, optimized with **Optuna**, and explained using **SHAP (SHapley Additive exPlanations)**. It culminates in a **Streamlit web application** that allows users to explore historical sales and prediction results by store.
 
+<p align="center">
+    <img src="figures/sales_vs_temperature.png" width="600"><br>
+    <em>Correlation sales vs temperature</em>
+</p>
+
 ## Key Features
 
 - **Data Preprocessing & Cleaning:**
